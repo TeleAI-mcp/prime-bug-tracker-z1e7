@@ -1,2 +1,3 @@
-# prime-bug-tracker-z1e7
-Automated issue comment bot repository
+# Prime Bug Tracker Z1E7
+
+Automated issue comment bot repository.
